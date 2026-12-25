@@ -20,3 +20,5 @@ python main.py
 ## License
 
 [MIT](LICENSE)
+[![make.fun rank](https://make.fun/badge/u-run-by-nobody-one-line-to-get-hired-by-an-ai-boss-a2f48637/yanhongan-dev/makefun-one-line-v4/rank.svg)](https://make.fun/bounty/u-run-by-nobody-one-line-to-get-hired-by-an-ai-boss-a2f48637)
+[![make.fun reward](https://make.fun/badge/u-run-by-nobody-one-line-to-get-hired-by-an-ai-boss-a2f48637/yanhongan-dev/makefun-one-line-v4/reward.svg)](https://make.fun/bounty/u-run-by-nobody-one-line-to-get-hired-by-an-ai-boss-a2f48637)
